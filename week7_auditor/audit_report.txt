@@ -1,0 +1,160 @@
+============================================================
+  SITE AUDIT REPORT
+============================================================
+  URL:     https://abc-design.kz
+  Date:    2026-05-02T21:52:49
+  Pages crawled:  20
+  Links checked:  647
+============================================================
+
+── SUMMARY ──────────────────────────────────────────────
+  Broken links:        0
+  Slow pages (>2s):    0
+  Missing <title>:     0
+  Missing description: 0
+
+── PAGES ────────────────────────────────────────────────
+
+  https://abc-design.kz
+    Status:      200
+    Load time:   0.66s
+    Title:       Создание сайтов Астана. Мы №1 в Казахстане
+    Description: Разработка сайтов Астана - веб студия ABC Design. Работаем с 2012 года. Создание сайтов в Астане и других городах Казахстана
+    Keywords:    —
+
+  https://abc-design.kz/
+    Status:      200
+    Load time:   0.62s
+    Title:       Создание сайтов Астана. Мы №1 в Казахстане
+    Description: Разработка сайтов Астана - веб студия ABC Design. Работаем с 2012 года. Создание сайтов в Астане и других городах Казахстана
+    Keywords:    —
+
+  https://abc-design.kz/nashi-klienty
+    Status:      200
+    Load time:   0.64s
+    Title:       Портфолио веб-студии ABC Design по созданию сайтов.
+    Description: Наши выполненные работы и портфолио нашей студии веб-разработки в Казахстане. Примеры работ компании ABC Design
+    Keywords:    —
+
+  https://abc-design.kz/ceny
+    Status:      200
+    Load time:   0.62s
+    Title:       Цены на создание сайтов в Астане. ABC Design Астана
+    Description: Цены на создание и разработку сайта в Астане. Узнайте сколько стоит создать сайт в Астане. Какова цена создания сайта визитки
+    Keywords:    —
+
+  https://abc-design.kz/soprovozhdenie-ofisov
+    Status:      200
+    Load time:   0.56s
+    Title:       Ведущая IT компания в Казахстане.Услуги IT компании в Астане| ABC Design.
+    Description: ABC Design - Международная IT компания из Астаны. Широчайший спектр IT услуг в Астане. Работаем по всему Миру.
+    Keywords:    —
+
+  https://abc-design.kz/razrabotka-sajtov
+    Status:      200
+    Load time:   0.57s
+    Title:       Техническая поддержка сайтов Астана. Доработка сайтов Астана | ABC Design.
+    Description: Техподдержка сайтов в Астане. Приведем ваш сайт в порядок, доработаем и устраним ошибки. Сопровождение сайтов.  ☎+7 777 666 94 61
+    Keywords:    —
+
+  https://abc-design.kz/razrabotka-prilozhenij
+    Status:      200
+    Load time:   0.63s
+    Title:       Разработка мобильных приложений Астана / Казахстан
+    Description: Разработка мобильных приложений с нуля в Астане. Разработка приложений для iOS и Android в Казахстане на Flutter под ключ.
+    Keywords:    —
+
+  https://abc-design.kz/prodvizhenie-sajtov
+    Status:      200
+    Load time:   0.61s
+    Title:       Продвижение сайтов Астана. Раскрутка сайтов в интернете.
+    Description: Эффективное продвижение вашего сайта в Астане и по всему Казахстану. Комплексное продвижение бизнеса в интернете под ключ.
+    Keywords:    —
+
+  https://abc-design.kz/prodvizhenie-sajtov/seo
+    Status:      200
+    Load time:   0.60s
+    Title:       SEO Астана. SEO продвижение Астана.
+    Description: Безопасное и эффективное SEO продвижение в Астане. SEO оптимизация от 100 000 тг/месяц
+    Keywords:    —
+
+  https://abc-design.kz/prodvizhenie-sajtov/kontekstnaya-reklama1
+    Status:      200
+    Load time:   0.67s
+    Title:       Контекстная реклама Астана | Google Ads и Яндекс Директ
+    Description: Настройка контекстной рекламы в Астане. Ведение рекламного кабинета Google Ads и Яндекс. Оптимизация бюджета и ключевых слов.
+    Keywords:    —
+
+  https://abc-design.kz/prodvizhenie-sajtov/smm
+    Status:      200
+    Load time:   0.58s
+    Title:       SMM продвижение Астана. Ведение соц. сетей и СММ продвижение
+    Description: Лучшее SMM продвижение в Астане от ведущего Digital агентства Казахстана. Ведение страниц и продвижение в Instagram. Креативное смм продвижение с гарантией.
+    Keywords:    —
+
+  https://abc-design.kz/otzyvy
+    Status:      200
+    Load time:   0.58s
+    Title:       Отзывы на создание сайтов от наших клиентов | ABC Design
+    Description: Отзывы и рекомендательные письма о студии создания сайтов в Казахстане - ABC Design.
+    Keywords:    —
+
+  https://abc-design.kz/o-nas
+    Status:      200
+    Load time:   0.55s
+    Title:       ABC Design | Нас выбирают для создания сайтов
+    Description: Студия ABC Design. Почему выбирают нас для создания сайта? Мы предлагаем комплексный подход при разработке каждого сайта и индивидуальную работу с каждым клиентом
+    Keywords:    —
+
+  https://abc-design.kz/kontakty
+    Status:      200
+    Load time:   0.57s
+    Title:       Контакты веб-студии ABC Design в Казахстане.
+    Description: Хотите с нами связаться? Контакты нашей компании вы можете найти на этой странице, либо связаться с нами по номеру +7 777 666 94 61
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/intervyu-dlya-kazahstan
+    Status:      200
+    Load time:   0.63s
+    Title:       Интервью для телеканала Казахстан.
+    Description: Расскажем как устроены современные каналы передачи и шифрования информации. О системе работы кодов, а также как их создают.
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/131-novost-na-tengri-news-o-nashej-kompanii
+    Status:      200
+    Load time:   0.57s
+    Title:       Новость на Tengri News о нашей компании
+    Description: Очередная публикация крупного СМИ о нашей веб-студии в Астане
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/103-predprinimateli-osnovatel-studii-veb-dizajna-sultan-malikov
+    Status:      200
+    Load time:   0.77s
+    Title:       Репортаж Хабар 24 о студии создания сайтов ABC Design
+    Description: Репортаж программы Предприниматели о нашей студии создания сайтов ABC Design
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/104-ot-studentov-startaperov-do-flagmana-otechestvennoj-it-industrii
+    Status:      200
+    Load time:   0.60s
+    Title:       От студентов-стартаперов до флагмана отечественной IT-индустрии
+    Description: Статья на сайте Форбс, про нашу компанию. Репортаж в СМИ про нашу веб студию.
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/113-ekspertnoe-intervyu-dlya-1-kanala
+    Status:      200
+    Load time:   0.60s
+    Title:       Экспертное интервью для 1 канала
+    Description: Студия ABC Design расскажет о способах незаконной рекламы
+    Keywords:    —
+
+  https://abc-design.kz/smi-o-nas/102-beeline-predlagaet-korporativnym-klientam-novyj-paket-digital-produktov
+    Status:      200
+    Load time:   0.56s
+    Title:       Сотрудничество ABC Design и Beeline
+    Description: Компания ABC Design и Beeline запустили совместную программу партнерства в сфере создания сайтов
+    Keywords:    —
+
+============================================================
+  End of report
+============================================================

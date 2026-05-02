@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JS Demo Page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: sans-serif; background: #f5f5f5; color: #111; }
+
+  /* NAV */
+  nav {
+    background: #222; padding: 0 1.5rem; height: 56px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .nav-logo { color: #fff; font-weight: bold; font-size: 1rem; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { color: #ccc; text-decoration: none; font-size: .9rem; }
+  .nav-links a:hover { color: #fff; }
+
+  .burger {
+    display: none; flex-direction: column; gap: 5px;
+    background: none; border: none; cursor: pointer;
+  }
+  .burger span { display: block; width: 22px; height: 2px; background: #fff; }
+
+  @media (max-width: 560px) {
+    .burger { display: flex; }
+    .nav-links {
+      position: absolute; top: 56px; left: 0; right: 0;
+      background: #222; flex-direction: column; gap: 0;
+      max-height: 0; overflow: hidden; transition: max-height .3s;
+    }
+    .nav-links.nav--open { max-height: 200px; }
+    .nav-links a { display: block; padding: .75rem 1.5rem; border-top: 1px solid #333; }
+  }
+
+  /* SECTIONS */
+  section { max-width: 700px; margin: 0 auto; padding: 3rem 1.5rem; }
+  h1 { font-size: 1.8rem; margin-bottom: .75rem; }
+  h2 { font-size: 1.3rem; margin-bottom: .75rem; }
+  p  { color: #555; margin-bottom: 1rem; line-height: 1.6; }
+  hr { border: none; border-top: 1px solid #ddd; max-width: 700px; margin: 0 auto; }
+
+  button {
+    padding: .55rem 1.4rem; font-size: .9rem;
+    border: 1px solid #333; border-radius: 4px;
+    background: #fff; cursor: pointer;
+  }
+  button:hover { background: #f0f0f0; }
+
+  /* FORM */
+  .field { display: flex; flex-direction: column; gap: .3rem; margin-bottom: 1rem; }
+  .field label { font-size: .85rem; font-weight: 600; }
+  .field input,
+  .field textarea {
+    font-family: sans-serif; font-size: .9rem;
+    border: 1px solid #ccc; border-radius: 4px;
+    padding: .5rem .7rem; outline: none;
+  }
+  .field input:focus,
+  .field textarea:focus { border-color: #555; }
+  .field textarea { min-height: 100px; resize: vertical; }
+
+  .field input.field--error,
+  .field textarea.field--error { border-color: red; }
+  .field input.field--ok,
+  .field textarea.field--ok { border-color: green; }
+  .field__hint { font-size: .78rem; color: red; min-height: 1em; }
+
+  .hp-field { display: none !important; }
+
+  .success-msg {
+    background: #e6f9ec; border: 1px solid #a3d9b1;
+    border-radius: 4px; padding: .75rem 1rem;
+    color: #1a5c2e; font-size: .9rem; margin-top: .75rem;
+  }
+
+  /* MODAL */
+  [role="dialog"] {
+    position: fixed; inset: 0; z-index: 100;
+    background: rgba(0,0,0,.45);
+    display: flex; align-items: center; justify-content: center;
+    padding: 1rem;
+  }
+  [role="dialog"][hidden] { display: none; }
+  .modal-box {
+    background: #fff; border-radius: 6px;
+    padding: 1.5rem; max-width: 360px; width: 100%;
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
+  }
+  .modal-box h3 { margin-bottom: .5rem; }
+  .modal-box p  { margin-bottom: 1rem; }
+</style>
+</head>
+<body>
+
+<!-- NAV (week4 — mobile menu + smooth scroll) -->
+<nav>
+  <span class="nav-logo">Demo Page</span>
+  <ul class="nav-links" id="mainNav">
+    <li><a href="#section1">Section 1</a></li>
+    <li><a href="#section2">Section 2</a></li>
+    <li><a href="#section3">Contact</a></li>
+  </ul>
+  <button class="burger" id="menuToggle" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- SECTION 1 (week4 — modal) -->
+<section id="section1">
+  <h1>Week 4 — Interactive Elements</h1>
+  <p>Burger menu (resize window to mobile), smooth scroll (nav links above), modal (button below).</p>
+  <button data-modal-open="demoModal">Open modal</button>
+</section>
+
+<hr>
+
+<!-- SECTION 2 -->
+<section id="section2">
+  <h2>Section 2</h2>
+  <p>Smooth scroll lands here when you click "Section 2" in the nav.</p>
+</section>
+
+<hr>
+
+<!-- CONTACT FORM (week5 — validation) -->
+<section id="section3">
+  <h2>Week 5 — Form Validation</h2>
+  <p>Try submitting empty or with a wrong email to see validation errors in real time.</p>
+
+  <form id="contactForm" novalidate>
+    <div class="hp-field"><input type="text" name="_hp" tabindex="-1"></div>
+
+    <div class="field">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" placeholder="Your name">
+      <span class="field__hint"></span>
+    </div>
+
+    <div class="field">
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com">
+      <span class="field__hint"></span>
+    </div>
+
+    <div class="field">
+      <label for="phone">Phone (optional)</label>
+      <input type="tel" id="phone" name="phone" placeholder="+7 700 000 0000">
+      <span class="field__hint"></span>
+    </div>
+
+    <div class="field">
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" placeholder="Your message..."></textarea>
+      <span class="field__hint"></span>
+    </div>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="success-msg" id="formSuccess" hidden>
+    ✓ Message sent successfully!
+  </div>
+</section>
+
+<!-- MODAL -->
+<div id="demoModal" role="dialog" aria-modal="true" hidden>
+  <div class="modal-box">
+    <h3>Modal Window</h3>
+    <p>Close by clicking the button, pressing Escape, or clicking the dark backdrop.</p>
+    <button data-modal-close>Close</button>
+  </div>
+</div>
+
+<script>
+'use strict';
+
+// ── WEEK 4: Mobile Menu ───────────────────────────────────────
+function initMobileMenu() {
+  const burger = document.getElementById('menuToggle');
+  const nav    = document.getElementById('mainNav');
+  if (!burger || !nav) return;
+
+  burger.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('nav--open');
+    burger.setAttribute('aria-expanded', String(isOpen));
+    burger.setAttribute('aria-label', isOpen ? 'Close menu' : 'Open menu');
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!nav.contains(e.target) && !burger.contains(e.target)) {
+      nav.classList.remove('nav--open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      nav.classList.remove('nav--open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
+
+// ── WEEK 4: Smooth Scroll ─────────────────────────────────────
+function initSmoothScroll() {
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', (e) => {
+      const target = document.querySelector(anchor.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+}
+
+// ── WEEK 4: Modals ────────────────────────────────────────────
+function initModals() {
+  document.querySelectorAll('[data-modal-open]').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const modal = document.getElementById(trigger.dataset.modalOpen);
+      if (!modal) return;
+      modal.removeAttribute('hidden');
+      modal.querySelector('[data-modal-close]')?.focus();
+    });
+  });
+
+  document.querySelectorAll('[data-modal-close]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      btn.closest('[role="dialog"]')?.setAttribute('hidden', '');
+    });
+  });
+
+  document.querySelectorAll('[role="dialog"]').forEach(modal => {
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.setAttribute('hidden', '');
+    });
+  });
+}
+
+// ── WEEK 5: Form Validation ───────────────────────────────────
+function showError(field, message) {
+  field.classList.add('field--error');
+  field.classList.remove('field--ok');
+  const hint = field.parentElement.querySelector('.field__hint');
+  if (hint) hint.textContent = message;
+}
+
+function clearError(field) {
+  field.classList.remove('field--error');
+  field.classList.add('field--ok');
+  const hint = field.parentElement.querySelector('.field__hint');
+  if (hint) hint.textContent = '';
+}
+
+const rules = {
+  name: [
+    { test: v => v.trim().length >= 2,   message: 'At least 2 characters required.' },
+    { test: v => v.trim().length <= 100,  message: 'Too long (max 100).' },
+  ],
+  email: [
+    { test: v => v.trim().length > 0,    message: 'Email is required.' },
+    { test: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()), message: 'Invalid email address.' },
+  ],
+  phone: [
+    { test: v => v.trim() === '' || /^\+?[\d\s\-()]{7,20}$/.test(v.trim()), message: 'Invalid phone number.' },
+  ],
+  message: [
+    { test: v => v.trim().length >= 10,   message: 'At least 10 characters required.' },
+    { test: v => v.trim().length <= 2000,  message: 'Too long (max 2000).' },
+  ],
+};
+
+function validateField(field) {
+  const fieldRules = rules[field.name];
+  if (!fieldRules) return true;
+  for (const rule of fieldRules) {
+    if (!rule.test(field.value)) { showError(field, rule.message); return false; }
+  }
+  clearError(field);
+  return true;
+}
+
+function initContactForm() {
+  const form       = document.getElementById('contactForm');
+  if (!form) return;
+  const fields     = Array.from(form.querySelectorAll('input, textarea'));
+  const submitBtn  = form.querySelector('[type="submit"]');
+  const successMsg = document.getElementById('formSuccess');
+  const honeypot   = form.querySelector('[name="_hp"]');
+
+  fields.forEach(field => {
+    field.addEventListener('blur',  () => validateField(field));
+    field.addEventListener('input', () => {
+      if (field.classList.contains('field--error')) validateField(field);
+    });
+  });
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (honeypot && honeypot.value) return;
+
+    const isValid = fields.every(f => validateField(f));
+    if (!isValid) { form.querySelector('.field--error')?.focus(); return; }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending…';
+
+    await new Promise(r => setTimeout(r, 900));
+    form.reset();
+    fields.forEach(f => f.classList.remove('field--ok'));
+    if (successMsg) successMsg.hidden = false;
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Send Message';
+  });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  initMobileMenu();
+  initSmoothScroll();
+  initModals();
+  initContactForm();
+});
+</script>
+</body>
+</html>
